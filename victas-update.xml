@@ -2,16 +2,16 @@
 <updates>
     <update>
         <name>Victas ledenadministratie (pakket)</name>
-        <description>Victas 1.54.0</description>
+        <description>Victas 1.54.1</description>
         <element>pkg_victas</element>
         <type>package</type>
-        <version>1.54.0</version>
+        <version>1.54.1</version>
         <client>site</client>
         <infourl title="Victas">https://github.com/jefdemas/victas-updates</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/jefdemas/victas-updates/claude/updates/pakketten/pkg_victas-1.54.0.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/jefdemas/victas-updates/claude/updates/pakketten/pkg_victas-1.54.1.zip</downloadurl>
         </downloads>
-        <sha512>1aea177c4d4fce7ffa9d4385561be285ba6174d63076e02b401c40c7c67f2d2a8da49fbb0b78837dc2ceba30ff0254801e0f09e2e37726a4151adb820529e40a</sha512>
+        <sha512>8d01577aea59d73d9ee68827fb9d2290d8075e68346727d5f6bec67de9ab922cd7a4a5064c3b20a9ab8b2518c9d81e10facb2f7bc0c378756c05937855969ece</sha512>
         <targetplatform name="joomla" version="(5|6)\..*"/>
         <php_minimum>8.1</php_minimum>
         <maintainer>Fanfare Victoria Rimburg</maintainer>
